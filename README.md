@@ -68,6 +68,11 @@ Pricing is set by the Actor on Apify and can change: see the [pricing page](http
 - Apify MCP tool for AI agents: `https://mcp.apify.com?tools=xsi/sitemap-url-extractor`
 - XSI-Ai: https://xsi-ai.com
 
+
+## n8n workflow
+
+Importable n8n workflow: [n8n/sitemap-url-extractor-n8n.json](n8n/sitemap-url-extractor-n8n.json). It calls the public paid Apify Actor [xsi/sitemap-url-extractor](https://apify.com/xsi/sitemap-url-extractor) at `https://api.apify.com/v2/acts/xsi~sitemap-url-extractor/run-sync-get-dataset-items` with a `maxTotalChargeUsd` cap. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. This file is not an n8n library listing.
+
 ## License
 
 MIT
