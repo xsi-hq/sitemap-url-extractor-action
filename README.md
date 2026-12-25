@@ -1,5 +1,7 @@
 # Sitemap URL Extractor (Apify)
 
+Product page: https://xsi-hq.github.io/paid-apify-catalog/sitemap-url-extractor/
+
 GitHub Action that extracts the page URLs of a website from its sitemaps and writes `results.json` plus `urls.txt`, and a job summary table.
 
 It runs the public Apify Actor [xsi/sitemap-url-extractor](https://apify.com/xsi/sitemap-url-extractor): robots.txt discovery, nested sitemap indexes, .gz, text sitemaps, RSS/Atom, lastmod, and an optional live HTTP status check. The Actor is paid per event on Apify and is billed to the Apify account whose token you provide. No Base USDC wallet is needed.
