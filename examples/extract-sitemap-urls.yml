@@ -1,0 +1,19 @@
+name: Extract sitemap URLs
+on:
+  workflow_dispatch:
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: sitemap
+        uses: xsi-hq/sitemap-url-extractor-action@v1
+        with:
+          apify-token: ${{ secrets.APIFY_TOKEN }}
+          urls: |
+            docs.apify.com
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sitemap-urls
+          path: sitemap-urls
